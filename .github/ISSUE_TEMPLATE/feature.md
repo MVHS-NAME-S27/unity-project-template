@@ -1,27 +1,18 @@
 
 ---
-name: Bug  
-about: Report unintended or incorrect behavior.
+name: Feature  
+about: Propose new functionality for the project.
 ---
 
 ## Description
 
-Describe the problem.
+Describe the feature and its intended purpose.
 
-## Steps to Reproduce
+## Requirements
 
-1. 
-2. 
-3. 
+- [ ] 
+- [ ] 
 
-## Expected Behavior
+## Acceptance Criteria
 
-Describe what should happen.
-
-## Actual Behavior
-
-Describe what happens instead.
-
-## Additional Information
-
-Include screenshots, error messages, or relevant observations.
+Describe how we will determine that the feature is complete.
